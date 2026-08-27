@@ -6,8 +6,12 @@ This project performs **Exploratory Data Analysis (EDA), data preprocessing, and
 
 The analysis focuses on understanding customer purchasing behavior across demographics, product categories, and purchase amounts. The cleaned dataset is prepared for future **machine learning-based purchase prediction**.
 
-## 📂 Dataset
+## 💻 KAGGLE LINK :::: 
+https://www.kaggle.com/code/krishtidas04/black-friday-sales-notebook
 
+(for reference )
+
+## 📂 Dataset
 The dataset contains **550,068 rows and 12 columns**, including:
 
 * Customer demographics — gender, age, occupation, marital status
